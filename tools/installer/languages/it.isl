@@ -1,0 +1,10 @@
+﻿; Free Download For Ever's installer in Italian: tools/installer/languages.py
+; (machine-translated; a native speaker may correct any line).
+
+[CustomMessages]
+TaskBrowser=Configura l'integrazione con il &browser (Chrome, Firefox)
+TaskTorrents=Apri i file .&torrent e i collegamenti magnet con Free Download For Ever
+TaskStartup=Avvia Free Download For Ever all'avvio di &Windows
+TaskGroupOther=Altro:
+Launch=Avvia Free Download For Ever
+KeepData=Eliminare anche l'elenco dei download e le impostazioni?%n%nI file scaricati non verranno comunque toccati.

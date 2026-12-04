@@ -1,0 +1,92 @@
+# Free Download For Ever: a calm, high-contrast blue theme for the private Windows build.
+# The same design language is used in both variants; the selected system mode chooses one.
+# Fluent controls, restrained surfaces, readable text and a bright download accent.
+
+name = "Free Download For Ever"
+icons = "mono"
+icon-set = "metro"
+
+[controls]
+field-focus = "ring"
+check = "fluent"
+button = "fluent"
+progress = "bar"
+scroll = "overlay"
+caption = "metro"
+focus = "ring"
+
+[sizes]
+radius = 8
+"radius.button" = 8
+"radius.part" = 5
+"radius.check" = 4
+"radius.flyout" = 12
+"radius.menu-item" = 7
+"radius.egui" = 8
+"radius.popup" = 10
+border = 1
+"focus-line" = 2
+"list.row" = 21
+"list.header" = 28
+
+[seeds.light]
+background = "#f3f6fb"
+surface = "#ffffff"
+header = "#edf2f8"
+text = "#15243a"
+accent = "#087fbd"
+selection = "#c9e8fa"
+error = "#b4234a"
+warning = "#8a5a00"
+success = "#08734f"
+
+[seeds.dark]
+background = "#0c1422"
+surface = "#121e30"
+header = "#17263b"
+text = "#e8f1fb"
+accent = "#38bdf8"
+selection = "#174765"
+error = "#ff8098"
+warning = "#f7ca72"
+success = "#52d6a0"
+
+[light]
+"button.accent" = "#c9e8fa"
+"button.accent.hot" = "#b2ddf6"
+"button.accent.pressed" = "#94cfee"
+"button.accent.bottom" = "#6eb9e3"
+"button.accent.text" = "#102b40"
+"button.accent.text.pressed" = "#102b40"
+"check.on" = "#087fbd"
+"check.on.hot" = "#086da2"
+"check.on.pressed" = "#075b88"
+"check.mark" = "#ffffff"
+"progress.bar" = "#087fbd"
+"progress.track" = "#dce7f1"
+"focus.ring" = "#006da8"
+"selection.text" = "#102b40"
+"tree.lines" = "#d7e1eb"
+"chip.web" = "#d9effb"
+"chip.torrent" = "#eee7fb"
+"chip.text" = "#183047"
+
+[dark]
+"button.accent" = "#38bdf8"
+"button.accent.hot" = "#67cdfa"
+"button.accent.pressed" = "#18a8e8"
+"button.accent.bottom" = "#0a8fcf"
+"button.accent.text" = "#06283a"
+"button.accent.text.pressed" = "#06283a"
+"check.on" = "#38bdf8"
+"check.on.hot" = "#67cdfa"
+"check.on.pressed" = "#18a8e8"
+"check.mark" = "#06283a"
+"progress.bar" = "#38bdf8"
+"progress.track" = "#25364c"
+"focus.ring" = "#38bdf8"
+"selection.text" = "#e8f1fb"
+"tree.lines" = "#26374d"
+"chip.web" = "#12364b"
+"chip.torrent" = "#2c2447"
+"chip.text" = "#e8f1fb"
