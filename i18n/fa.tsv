@@ -530,7 +530,6 @@
 #. window title in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
 	About Free Download For Ever	درباره Free Download For Ever
-	About Free Download For Ever	درباره Free Download For Ever
 #. text in whereis.rs
 #. a download's server's round trip: {ms} a number of milliseconds, {reach} near, medium or far
 #, machine
@@ -3799,7 +3798,6 @@
 #. text in the Options window
 #, machine
 	Launch Free Download For Ever on startup	اجرای Free Download For Ever هنگام راه‌اندازی
-	Launch Free Download For Ever on startup	اجرای Free Download For Ever هنگام راه‌اندازی
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4315,7 +4313,6 @@
 #. window title: the Options window
 #, machine
 	Free Download For Ever Configuration	پیکربندی Free Download For Ever
-	Free Download For Ever	Free Download For Ever
 	Free Download For Ever Settings	تنظیمات Free Download For Ever
 #. text in crashui.rs
 #, machine
@@ -10719,7 +10716,6 @@ key	Up / Down	بالا / پایین
 	Original project website	وب‌سایت پروژه اصلی
 
 menu	&About Free Download For Ever	درباره &Free Download For Ever
-menu	&About Free Download For Ever	درباره Free Download For Ever
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -11480,7 +11476,6 @@ menu	Original project website	وب‌سایت پروژه اصلی
 menu	Report an issue with the source project	گزارش مشکل به پروژه اصلی
 extension	Free Download For Ever didn't answer	Free Download For Ever پاسخ نداد
 extension	Sending to Free Download For Ever...	در حال ارسال به Free Download For Ever...
-	Free Download For Ever {version} is available (released {date}).	نسخه {version} از Free Download For Ever منتشر شده است ({date}).
 	&X11 (XWayland)	&X11 (XWayland)
 	Click'n'Load	Click'n'Load
 	SAN: {san}	SAN: {san}
